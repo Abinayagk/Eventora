@@ -12,6 +12,8 @@
 
 # testing
 /coverage
+/test-results
+/playwright-report
 
 # production
 /build
@@ -22,3 +24,9 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+# Firebase debug logs
+firebase-debug.log
+firestore-debug.log
+
+# CodeZero internal files
+.code0/
